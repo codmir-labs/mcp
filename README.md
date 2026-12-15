@@ -15,15 +15,15 @@
 </p>
 
 <p align="center">
-  <a href="#clients"><img alt="Claude Desktop and Claude Code" src="https://img.shields.io/badge/Claude-Desktop%20%26%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white"></a>
-  <a href="#clients"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-mcp.json-000000?style=flat-square&logo=cursor&logoColor=white"></a>
-  <a href="#clients"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-mcp.json-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"></a>
-  <a href="#clients"><img alt="Windsurf" src="https://img.shields.io/badge/Windsurf-mcp__config.json-0B100F?style=flat-square"></a>
-  <a href="#tool-reference"><img alt="83 tools on main" src="https://img.shields.io/badge/tools-83%20on%20main-3B82F6?style=flat-square"></a>
-  <a href="#screen-vision"><img alt="Screen vision on X11 and Wayland" src="https://img.shields.io/badge/screen-X11%20%2B%20Wayland-06B6D4?style=flat-square"></a>
-  <a href="#voice"><img alt="Voice through a local daemon" src="https://img.shields.io/badge/voice-local%20daemon-D946EF?style=flat-square"></a>
-  <a href="#the-codmir-diagnostic-command"><img alt="codmir-diagnostic CLI" src="https://img.shields.io/badge/CLI-codmir--diagnostic-84CC16?style=flat-square"></a>
-  <a href="#programmatic-use"><img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+  <a href="#clients"><img alt="Claude Desktop and Claude Code" src="https://img.shields.io/badge/Claude-Desktop%20%26%20Code-171717?style=flat-square&logo=anthropic&logoColor=white"></a>
+  <a href="#clients"><img alt="Cursor" src="https://img.shields.io/badge/Cursor-mcp.json-171717?style=flat-square&logo=cursor&logoColor=white"></a>
+  <a href="#clients"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-mcp.json-171717?style=flat-square&logo=visualstudiocode&logoColor=white"></a>
+  <a href="#clients"><img alt="Windsurf" src="https://img.shields.io/badge/Windsurf-mcp__config.json-171717?style=flat-square"></a>
+  <a href="#tool-reference"><img alt="83 tools on main" src="https://img.shields.io/badge/tools-83%20on%20main-171717?style=flat-square"></a>
+  <a href="#screen-vision"><img alt="Screen vision on X11 and Wayland" src="https://img.shields.io/badge/screen-X11%20%2B%20Wayland-171717?style=flat-square"></a>
+  <a href="#voice"><img alt="Voice through a local daemon" src="https://img.shields.io/badge/voice-local%20daemon-171717?style=flat-square"></a>
+  <a href="#the-codmir-diagnostic-command"><img alt="codmir-diagnostic CLI" src="https://img.shields.io/badge/CLI-codmir--diagnostic-171717?style=flat-square"></a>
+  <a href="#programmatic-use"><img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-171717?style=flat-square&logo=typescript&logoColor=white"></a>
   <a href="#requirements"><img alt="MCP SDK 1.x" src="https://img.shields.io/badge/%40modelcontextprotocol%2Fsdk-1.x-171717?style=flat-square"></a>
 </p>
 
