@@ -1,6 +1,6 @@
 ---
 name: report-a-bug
-description: Report a bug in any company's product through Codmir, or find out whether it is known already. Use when the user has a problem with software, a website, an app or an AI model that somebody else makes, wants to tell that company, asks whether others have the same problem, or wants to add their voice to a report.
+description: Report a bug in any company's product through Codmir, or find out whether it is known already. Use when the user has a problem with software, a website, an app or an AI model that somebody else makes, wants to tell that company, asks whether others have the same problem, or wants to add their vote to a report.
 ---
 
 # Report a bug with Codmir
@@ -27,16 +27,17 @@ If the bug is in the user's own code, help to repair it instead. This skill is f
 
 Search with the company's name and one or two words of the error. The search looks for exactly the text you give it, so a whole sentence finds nothing. Try other words before you decide that it is new.
 
-If a report describes the same bug, show it with its link and offer to add the user's voice to it. That helps more than a second report.
+If a report describes the same bug, show it with its link and offer to add the user's vote to it. That helps more than a second report.
 
 ## 3. Write the report
 
 - The title names the thing and what goes wrong, such as "Export to CSV drops the last row".
 - One bug for one report.
-- Write in English, so that the company can read it, and leave the words of an error as they are.
+- Put the exact words of the error into the description. The search reads only the title and the description.
+- Write in English, so that the company can read it, and leave the words of an error as they are. If the user writes in another language, tell them in that language what the report says.
 - Take out what is nobody's business: keys, passwords, tokens, cookies, e-mail addresses, phone numbers, names of other people and of customers, internal addresses, and file paths that show a person's name. Write `[removed]` in their place.
 
-An opinion on an answer of an AI model is not a bug report. For that there is `report_feedback`, with the same care.
+An opinion on an answer of an AI model is not a bug report. For that there is `report_feedback`, with the same care. It sends the question and the answers too, and others can read them: show all of it and wait for a yes. Give no link afterwards, because Codmir has no page for it yet.
 
 ## 4. Decide whether it is a security problem
 
@@ -46,6 +47,6 @@ Describe the hole, and do not try it out on a system that is not the user's own.
 
 ## 5. Show it and wait for a yes
 
-Show the whole report as it will be sent. Say whether it will be public or private, and that the user's name on Codmir stands beside it, unless their profile there hides it. Send it only after a clear yes. If something changes, show it again.
+Show the whole report as it will be sent. Say whether it will be public or private, and that the user's name on Codmir stands beside it, unless their profile there hides it. Send it only after a clear yes, and send nothing else of the conversation. If something changes, show it again.
 
-Afterwards give the user the link. Say who can open it if it is private.
+Afterwards give the user the link. If it is private, say who can open it, and that nobody gets a message about it yet: if it is urgent, the user should write to the company as well.

@@ -10,9 +10,9 @@ Tell Claude what went wrong. For example:
 
 - "The export in this app drops the last row. Report it to them."
 - "Is it known that their login page stays blank in Safari?"
-- "Add my voice to that report."
+- "Add my vote to that report."
 
-Claude looks for an existing report first and asks for what is missing. Then it shows you the whole report. The report is sent only after your yes.
+Claude looks for an existing report first and asks for what is missing. Then it shows you the whole report. The plugin tells Claude to send it only after your yes.
 
 A security problem goes in as a private report. You can open it, and so can the company once Codmir has confirmed that the page is theirs. Until then, Codmir's staff can.
 
@@ -23,7 +23,7 @@ A security problem goes in as a private report. You can open it, and so can the 
    - In the Claude app: open Customize, then Plugins, add the marketplace `codmir-labs/mcp`, and install Codmir
 2. Sign in. In Claude Code, run `/mcp` and choose Codmir. In the Claude app, connect it on the plugin's page. Your browser opens, and there is no key to paste.
 
-You need a Codmir account. New accounts are let in step by step: [ask for yours here](https://www.codmir.com/waitlist).
+You need a Codmir account that may use the web app. For now that is by invitation: [join the waiting list](https://www.codmir.com/waitlist). The open Platform account cannot connect Claude yet.
 
 ## What is in it
 
@@ -38,9 +38,10 @@ When Claude works with `report-a-bug`, this goes to Codmir:
 
 - the company's name and the words Claude searches for
 - the report you said yes to
-- your voice for a report of somebody else, or your opinion on an answer of an AI model, when you ask for it
+- your vote for a report of somebody else, when you ask for it
+- your opinion on an answer of an AI model, together with your question and the answers, when you ask for it
 
-The skill sends nothing else of your conversation. Anybody can read a public report, with your name on Codmir beside it. On your Codmir profile you decide whether your name is shown.
+The skill tells Claude to send nothing else of your conversation. Anybody can read a public report, with your name on Codmir beside it. On your Codmir profile you decide whether your name is shown. Others can read an opinion on an AI answer too.
 
 The connection may offer Claude more tools than these, for people who keep their projects and tickets on Codmir.
 

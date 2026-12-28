@@ -2,7 +2,7 @@
 
 Issues and pull requests are welcome.
 
-- **Something in Codmir does not work:** report it on [our page](https://www.codmir.com/c/codmir/bugs/new). A security problem belongs there too, marked as one, and not into an issue: there it stays private.
+- **Something in Codmir does not work:** report it on [our page](https://www.codmir.com/c/codmir/bugs/new). A security problem belongs there too, marked as one. Then it stays private. Please do not open an issue for it.
 - **A question or an idea:** open an issue.
 
 ## Change a plugin
