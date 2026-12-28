@@ -47,6 +47,13 @@ turns an AI coding session into a bug report.
 
 Works with **Claude Desktop**, **Claude Code**, **Cursor**, **VS Code** and **Windsurf**.
 
+> [!TIP]
+> **Do you use Claude and only want to report bugs?** Then you don't need this server. Add the plugin *Codmir* instead:
+> it connects Claude to Codmir's own server, and nothing runs on your computer. In Claude Code, type
+> `/plugin marketplace add codmir-labs/mcp`, then `/plugin install codmir@codmir`. In the Claude app, add the marketplace
+> `codmir-labs/mcp`, or upload [`codmir.zip`](https://github.com/codmir-labs/mcp/releases/latest/download/codmir.zip) from
+> the [latest release](https://github.com/codmir-labs/mcp/releases/latest). [More about the plugin](plugins/codmir/README.md)
+
 ```bash
 npx -y -p @codmir/mcp codmir-mcp
 ```
@@ -2659,7 +2666,7 @@ its README, its licence and the assets of this page. Report problems and questio
 ## Repository layout
 
 This is the layout of `packages/mcp`, the directory this package is built from. This repository holds the README, the
-licence and `docs/assets/`; the source paths below are listed for orientation.
+licence, `docs/assets/` and the plugins for Claude in `plugins/`; the source paths below are listed for orientation.
 
 | Path                                                 | What it holds                                                                                                                     |
 | ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |

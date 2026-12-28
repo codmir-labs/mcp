@@ -1,0 +1,23 @@
+{
+  "name": "codmir",
+  "displayName": "Codmir",
+  "version": "1.1.0",
+  "description": "Report bugs in any company's product from Claude, and find out whether somebody reported them before you.",
+  "author": {
+    "name": "Codmir Labs",
+    "email": "support@codmir.com",
+    "url": "https://www.codmir.com"
+  },
+  "homepage": "https://www.codmir.com",
+  "repository": "https://github.com/codmir-labs/mcp",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://www.codmir.com/privacy-policy",
+  "keywords": [
+    "codmir",
+    "bug-reports",
+    "bugs",
+    "bug-hunting",
+    "mcp",
+    "connector"
+  ]
+}

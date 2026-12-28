@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a bug
+    url: https://www.codmir.com/c/codmir/bugs/new
+    about: Something in Codmir does not work. Reports on our page get a number and an answer, and others can add their voice.
+  - name: Report a security problem
+    url: https://www.codmir.com/c/codmir/bugs/new
+    about: Please don't describe it in an issue here. Mark the report as a security problem, and it stays private.
