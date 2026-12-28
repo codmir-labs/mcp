@@ -15,6 +15,8 @@ import { fileURLToPath } from "node:url";
 const VERSION = /^(\d+)\.(\d+)\.(\d+)$/;
 const NAME = /^[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?$/;
 const NOT_WANTED = /(^|\/)(\.gitattributes|\.DS_Store|Thumbs\.db|desktop\.ini|\.npmrc)$|(^|\/)__MACOSX\//;
+const MAY_RUN = /^(?!skills\/|\.claude-plugin\/)[^/]+\/|^\.(?!mcp\.json$|claude-plugin\/)/;
+const FIELDS = ["name", "displayName", "version", "description", "author", "homepage", "repository", "license", "privacyPolicyUrl", "keywords"];
 const NOT_TEXT = /\.(png|jpe?g|gif|webp|woff2?|ttf|otf)$/i;
 const MAX_BYTES = 256 * 1024;
 const ICON = /^\.claude-plugin\/icon\.(png|jpe?g)$/i;
@@ -84,7 +86,9 @@ export function check(root, { base } = {}) {
       continue;
     }
     const plugin = json(root, `${at}/.claude-plugin/plugin.json`, wrong);
+    if (plugin === null) wrong.push(`${name}: plugin.json is empty`);
     if (plugin) {
+      for (const field of Object.keys(plugin)) if (!FIELDS.includes(field)) wrong.push(`${name}: plugin.json may not have ${field}`);
       if (plugin.name !== name) wrong.push(`${name}: plugin.json has the name ${plugin.name}`);
       for (const field of ["displayName", "description", "license"]) if (!plugin[field]) wrong.push(`${name}: plugin.json has no ${field}`);
       if (!plugin.author?.name) wrong.push(`${name}: plugin.json has no author.name`);
@@ -119,7 +123,7 @@ export function check(root, { base } = {}) {
     if (own.length > 512) wrong.push(`${name}: more than 512 files`);
     for (const { mode, path } of own) {
       if (mode === "120000" || mode === "160000") wrong.push(`${path}: a link or a submodule cannot be in a plugin`);
-      else if (NOT_WANTED.test(path)) wrong.push(`${path}: this file cannot be in a plugin`);
+      else if (NOT_WANTED.test(path) || MAY_RUN.test(path.slice(at.length + 1))) wrong.push(`${path}: this file cannot be in a plugin`);
       else if (existsSync(join(root, path))) {
         const icon = ICON.test(path.slice(at.length + 1));
         if (statSync(join(root, path)).size > (icon ? MAX_ICON_BYTES : MAX_BYTES)) wrong.push(`${path}: larger than ${icon ? "2 MB" : "256 KB"}`);
@@ -149,7 +153,7 @@ export function pack(root, out, ref = "HEAD") {
 export function release(root, { dryRun = false, gh = (...args) => execFileSync("gh", args, { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }) } = {}) {
   const commit = git(root, "rev-parse", "HEAD").trim();
   // The list and not one question per tag: a question that fails for another reason must not look like "there is none".
-  const there = new Set(JSON.parse(gh("release", "list", "--limit", "1000", "--json", "tagName")).map((r) => r.tagName));
+  const there = new Set(JSON.parse(gh("release", "list", "--exclude-drafts", "--limit", "1000", "--json", "tagName")).map((r) => r.tagName));
   const out = mkdtempSync(join(tmpdir(), "plugins-"));
   const zips = pack(root, join(out, "zips"));
   const made = [];
