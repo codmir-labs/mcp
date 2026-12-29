@@ -1,0 +1,20 @@
+{
+  "name": "codmir",
+  "owner": {
+    "name": "Codmir Labs",
+    "email": "support@codmir.com"
+  },
+  "description": "Codmir's plugins for Claude.",
+  "plugins": [
+    {
+      "name": "codmir",
+      "displayName": "Codmir",
+      "description": "Report bugs in any company's product from Claude, and find out whether somebody reported them before you.",
+      "source": "./plugins/codmir",
+      "category": "development"
+    }
+  ],
+  "renames": {
+    "codmir-connector": "codmir"
+  }
+}

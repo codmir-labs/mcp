@@ -1,0 +1,30 @@
+# Looks at every change to the plugins. It only reads: it runs for pull requests from forks too, so it gets no key and no right to write.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  plugins:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: The check itself works
+        run: node --test .github/scripts/plugins.test.mjs
+      - name: Every plugin is in order
+        env:
+          BASE: ${{ github.base_ref }}
+        run: node .github/scripts/plugins.mjs check ${BASE:+--base "origin/$BASE"}
