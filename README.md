@@ -464,6 +464,15 @@ flowchart LR
     c3 --> api
 ```
 
+<!-- picture: flow -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codmir-labs/mcp/main/docs/assets/flow-dark.svg">
+    <img alt="Your assistant talks to codmir-mcp over stdio. The server routes each call by the name of the tool. Some tools run on your machine and need no sign-in, such as those for your code and screen. Others go to the Codmir API and need a sign-in, such as those for tickets and sprints." src="https://raw.githubusercontent.com/codmir-labs/mcp/main/docs/assets/flow-light.svg" width="100%">
+  </picture>
+</p>
+<!-- /picture -->
+
 ### Where each tool runs
 
 | Handler                     | Tools                                                      | Talks to                                                                      | Needs a login                                                     |
